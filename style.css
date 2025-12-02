@@ -1,28 +1,28 @@
 
 :root {
-    /* Dark (ajustado: menos extremo, tons quentes/dourados) */
-    --bg-dark: #1a160f;           /* fundo escuro mas não preto absoluto */
-    --bg-light-dark: #2b2418;     /* seções levemente mais claras */
-    --text-primary: #fbf7f0;      /* creme claro para leitura */
-    --text-secondary: #e6d8a6;    /* dourado suave para suportes */
-    --accent-color: #d9b84a;      /* dourado principal */
+    
+    --bg-dark: #1a160f;           
+    --bg-light-dark: #2b2418;     
+    --text-primary: #fbf7f0;      
+    --text-secondary: #e6d8a6;    
+    --accent-color: #d9b84a;      
 
-    /* helpers (use RGB para sombras/transparências) */
+    
     --accent-rgb: 217,184,74;
-    --glass-bg: rgba(28, 22, 14, 0.7);   /* vidro mais visível no dark */
+    --glass-bg: rgba(28, 22, 14, 0.7);   
     --glass-border: rgba(var(--accent-rgb), 0.08);
     --card-bg: rgba(40, 34, 24, 0.6);
     --card-shadow: rgba(var(--accent-rgb), 0.12);
 }
 
-/* Light mode overrides (aplique body.light-mode) */
+
 body.light-mode {
-    /* Light (bem mais claro conforme pediu) */
-    --bg-dark: #fcfbf8;          /* quase branco quente */
-    --bg-light-dark: #f6f4ef;    /* seções claras em creme */
-    --text-primary: #4e340f;     /* texto escuro legível */
-    --text-secondary: #9b7f30;   /* dourado mais sutil no claro */
-    --accent-color: #c99c2a;     /* dourado mais amarelado */
+    
+    --bg-dark: #fcfbf8;          
+    --bg-light-dark: #f6f4ef;    
+    --text-primary: #4e340f;     
+    --text-secondary: #9b7f30;   
+    --accent-color: #c99c2a;     
 
     --accent-rgb: 201,156,42;
     --glass-bg: rgba(255,255,255,0.85);
@@ -32,7 +32,7 @@ body.light-mode {
 }
 
 
-/* smooth transition for theme changes */
+
 body, .navbar-glass, .project-card, .skill-tag, .foto-perfil, footer, .btn {
     transition: background-color 0.28s ease, color 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
 }
@@ -52,7 +52,7 @@ h1, h2, h3, h4, h5, h6 {
     font-weight: 600;
 }
 
-/* --- Seções Alternadas --- */
+
 .section-darker {
     background-color: var(--bg-light-dark);
 }
@@ -61,9 +61,9 @@ section {
     padding: 6rem 0;
 }
 
-/* --- Navbar "Glassmorphism" --- */
+
 .navbar-glass {
-    background: rgba(20, 16, 10, 0.75); /* fundo escuro semi-transparente com tom quente */
+    background: rgba(20, 16, 10, 0.75); 
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
     border-bottom: 1px solid rgba(212, 175, 55, 0.08);
@@ -78,7 +78,7 @@ section {
     color: var(--accent-color) !important;
 }
 
-/* --- Seção Hero --- */
+
 .hero-section {
     min-height: 100vh;
     background: linear-gradient(rgba(15, 14, 10, 0.75), rgba(15, 14, 10, 1)), url('fotos/coder-anonymous-mask-i68czmuweeutefmc.jpg');
@@ -96,7 +96,7 @@ section {
     box-shadow: 0 0 20px rgba(212, 175, 55, 0.35);
 }
 
-/* --- Efeito Máquina de Escrever (Typewriter) --- */
+
 .typewriter-text {
     color: var(--accent-color);
     font-weight: 600;
@@ -109,7 +109,7 @@ section {
     to { border-right-color: transparent; }
 }
 
-/* --- Cards de Projeto (Glassmorphism) --- */
+
 .project-card {
     background: rgba(36, 30, 20, 0.55);
     backdrop-filter: blur(5px);
@@ -132,7 +132,7 @@ section {
     padding-top: 1rem;
 }
 
-/* --- Tags de Habilidade --- */
+
 #skill-tags {
     display: flex;
     flex-wrap: wrap;
@@ -156,7 +156,7 @@ section {
     transform: scale(1.05);
 }
 
-/* --- Rodapé --- */
+
 footer {
     border-top: 1px solid rgba(212, 175, 55, 0.06);
 }
@@ -171,7 +171,7 @@ footer {
     color: var(--accent-color);
 }
 
-/* --- Animação de Fade-in no Scroll --- */
+
 .fade-in-section {
     opacity: 0;
     transform: translateY(30px);
